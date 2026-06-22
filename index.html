@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleman Sineas Inklusif - Yayasan Hanenda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6', // Teal
+                            600: '#0d9488',
+                            900: '#134e4a',
+                        },
+                        dark: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for animations and specific aesthetics */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #14b8a6, #3b82f6);
+        }
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .chart-bar {
+            transition: width 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-sans bg-dark text-slate-300 antialiased selection:bg-brand-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-500 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-brand-500/30">H</div>
+                    <span class="font-bold text-xl text-white tracking-wide">YAYASAN HANENDA</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#vision" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Visi</a>
+                    <a href="#program" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Program</a>
+                    <a href="#business" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Ekonomi Sirkular</a>
+                    <a href="#portfolio" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Portofolio</a>
+                    <a href="#budget" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Anggaran</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="#contact" class="px-6 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-sm font-medium border border-white/20 transition-all">Dukung Kami</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-dark opacity-90 z-10"></div>
+            <!-- Simulating a film set background with CSS -->
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl filter mix-blend-screen"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl filter mix-blend-screen"></div>
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at center, transparent 0%, #0f172a 100%), repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,0.02) 2px, rgba(255,255,255,0.02) 4px);"></div>
+        </div>
+
+        <div class="relative z-20 max-w-5xl mx-auto px-4 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel text-brand-100 text-sm font-medium mb-8 fade-in-up">
+                <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                Proposal Dana Hibah Pemkab Sleman 2026
+            </div>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-white leading-tight mb-6 fade-in-up delay-100">
+                Sleman Sineas Inklusif:<br>
+                <span class="text-gradient">Mengubah Stigma Menjadi Karya</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 mb-10 max-w-3xl mx-auto font-light fade-in-up delay-200">
+                Membangun purwarupa ekosistem ekonomi kreatif bagi difabel pertama di DIY. Dari belas kasihan menuju kemandirian profesional.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 fade-in-up delay-300">
+                <a href="#vision" class="px-8 py-4 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold transition-all shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2">
+                    Mulai Eksplorasi <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+            
+            <div class="mt-20 fade-in-up delay-500">
+                <p class="text-sm tracking-widest uppercase text-slate-500 mb-4">Tagline Kami</p>
+                <p class="text-2xl font-serif italic text-white/80">"Aku Kamu Kita Setara"</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="py-24 relative bg-slate-900 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up">
+                    <h2 class="text-sm font-bold text-brand-500 tracking-wider uppercase mb-3">Latar Belakang</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-snug">Mengapa Perfilman? <br>Mengapa Sleman?</h3>
+                    <div class="space-y-6 text-slate-400">
+                        <p>
+                            Pendekatan karitatif (bantuan sosial) memang menyelesaikan masalah lapar hari ini, namun tidak memutus rantai ketergantungan. Kita butuh solusi yang menyentuh akar kemerdekaan finansial.
+                        </p>
+                        <p>
+                            <strong>Industri kreatif adalah ruang yang paling buta terhadap batasan fisik.</strong> Sebuah karya visual yang indah atau <em>editing</em> yang presisi dinilai murni dari kualitasnya, bukan dari apakah pembuatnya menggunakan kursi roda atau berbahasa isyarat.
+                        </p>
+                        <div class="p-6 rounded-2xl glass-panel border-l-4 border-l-brand-500 mt-8">
+                            <h4 class="text-white font-semibold mb-2">Sleman Sebagai Ground Zero</h4>
+                            <p class="text-sm text-slate-300">Dengan ekosistem kampus dan <em>creative hub</em> yang masif, Kabupaten Sleman adalah purwarupa ideal. Keberhasilan di sini akan menjadi cetak biru (blueprint) inklusivitas yang akan diadopsi oleh seluruh DIY.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative fade-in-up delay-200">
+                    <!-- Image Placeholder for a film set with diverse crew -->
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&q=80&w=1000" alt="Film Production" class="w-full h-full object-cover opacity-80 mix-blend-luminosity hover:mix-blend-normal transition-all duration-700">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-brand-500 text-white p-6 rounded-2xl shadow-xl max-w-xs">
+                        <div class="text-4xl font-bold mb-1">100%</div>
+                        <div class="text-sm font-medium">Fokus pada transisi dari objek santunan menjadi subjek karya.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="py-24 relative bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h2 class="text-sm font-bold text-brand-500 tracking-wider uppercase mb-3">Model Pemberdayaan</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-white mb-6">Bukan Sekadar Pelatihan</h3>
+                <p class="text-slate-400">Program ini mendisrupsi model konvensional yang terputus pasca-laporan. Kami merancang ekosistem mandiri yang terus berputar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="glass-panel p-8 rounded-3xl hover:bg-white/5 transition-all duration-300 fade-in-up delay-100 relative group overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-brand-500/10 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/20 text-brand-500 flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Multi-Level Mentoring</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        20 peserta (Angkatan Perintis) tidak hanya dilatih menjadi profesional, tapi diinkubasi menjadi <strong>Instruktur Pendamping</strong>. Tahun depan, merekalah yang akan mengajari angkatan baru, menciptakan efek bola salju kompetensi tanpa batas.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="glass-panel p-8 rounded-3xl hover:bg-white/5 transition-all duration-300 fade-in-up delay-200 relative group overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-500/20 text-blue-500 flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Direktori Digital Talent</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Membangun <strong>"LinkedIn Difabel"</strong>. Seluruh portofolio peserta diunggah ke direktori terbuka. Jika Pemkab atau PH lokal butuh videografer, mereka dapat merekrut berdasarkan bukti karya nyata, menghapus batasan keraguan pasar.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="glass-panel p-8 rounded-3xl hover:bg-white/5 transition-all duration-300 fade-in-up delay-300 relative group overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-bl-full -z-10 group-hover:scale-110 transition-transform"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Siklus Produksi Kontinu</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Untuk menjaga ketajaman kompetensi teknis, kelompok sineas difabel ini diwajibkan memproduksi minimal 1 karya kolaboratif baru setiap triwulan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="business" class="py-24 relative bg-slate-900 border-y border-white/5 overflow-hidden">
+        <div class="absolute right-0 top-0 w-1/2 h-full bg-gradient-to-l from-brand-900/20 to-transparent -z-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 fade-in-up">
+                    <h2 class="text-sm font-bold text-brand-500 tracking-wider uppercase mb-3">Exit Strategy & Sustainability</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-6">Inovasi Dana Abadi Yayasan</h3>
+                    <p class="text-slate-400 mb-8">
+                        Peralatan yang dibeli dari hibah ini (Kamera, Lensa, Laptop) tidak akan menjadi rongsokan pasca program. Kami mengubahnya menjadi <strong>Unit Usaha Jasa Kreatif</strong> yang mencetak <em>running profit</em>.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <!-- Stat 1 -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="font-medium text-white">Distribusi: Insentif Sineas Difabel</span>
+                                <span class="text-brand-400 font-bold">40%</span>
+                            </div>
+                            <div class="w-full bg-white/10 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-brand-600 to-brand-400 h-2 rounded-full chart-bar" style="width: 0%" data-width="40%"></div>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">Honorarium proporsional bagi talenta disabilitas yang bertugas.</p>
+                        </div>
+                        
+                        <!-- Stat 2 -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="font-medium text-white">Distribusi: Maintenance Aset</span>
+                                <span class="text-blue-400 font-bold">30%</span>
+                            </div>
+                            <div class="w-full bg-white/10 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2 rounded-full chart-bar" style="width: 0%" data-width="30%"></div>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">Pencadangan khusus untuk penyusutan, asuransi, dan servis.</p>
+                        </div>
+
+                        <!-- Stat 3 -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="font-medium text-white">Distribusi: Kas Dana Abadi Yayasan</span>
+                                <span class="text-purple-400 font-bold">30%</span>
+                            </div>
+                            <div class="w-full bg-white/10 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-purple-600 to-purple-400 h-2 rounded-full chart-bar" style="width: 0%" data-width="30%"></div>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">Suntikan pendanaan untuk membiayai operasional dan angkatan berikutnya mandiri.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-100 flex gap-4 items-start">
+                        <i class="fas fa-chart-line text-emerald-400 text-xl mt-1"></i>
+                        <div>
+                            <h5 class="font-bold mb-1">Titik Impas (BEP) Cepat</h5>
+                            <p class="text-sm opacity-80">Dengan proyeksi pendapatan kotor konservatif Rp 8.200.000/bulan, nilai keekonomian aset hibah akan BEP hanya dalam waktu <strong>7 bulan</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 fade-in-up delay-200">
+                    <!-- Interactive Mockup of LinkedIn Difabel -->
+                    <div class="glass-panel rounded-3xl p-2 pb-0 overflow-hidden shadow-2xl relative border-brand-500/20">
+                        <div class="absolute top-0 left-0 w-full h-10 bg-white/5 flex items-center px-4 gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                            <div class="mx-auto text-xs text-slate-400 font-mono">direktori.hanenda.org</div>
+                        </div>
+                        <div class="mt-10 bg-dark p-6 rounded-b-2xl border border-white/5">
+                            <div class="flex justify-between items-center mb-6">
+                                <h4 class="text-white font-bold">Katalog Talent Sleman</h4>
+                                <span class="text-xs bg-brand-500/20 text-brand-400 px-2 py-1 rounded">Hire Now</span>
+                            </div>
+                            
+                            <!-- Mock Profile 1 -->
+                            <div class="flex gap-4 items-center mb-4 p-3 rounded-xl hover:bg-white/5 transition border border-transparent hover:border-white/10 cursor-pointer">
+                                <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&q=80&w=100&h=100" class="w-12 h-12 rounded-full object-cover">
+                                <div class="flex-1">
+                                    <h5 class="text-white text-sm font-bold">Budi Santoso</h5>
+                                    <p class="text-slate-400 text-xs">Video Editor & Colorist (Teman Tuli)</p>
+                                </div>
+                                <div class="text-xs font-mono text-brand-400"><i class="fas fa-play-circle mr-1"></i>Showreel</div>
+                            </div>
+
+                             <!-- Mock Profile 2 -->
+                             <div class="flex gap-4 items-center mb-4 p-3 rounded-xl hover:bg-white/5 transition border border-transparent hover:border-white/10 cursor-pointer">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100&h=100" class="w-12 h-12 rounded-full object-cover">
+                                <div class="flex-1">
+                                    <h5 class="text-white text-sm font-bold">Ayu Lestari</h5>
+                                    <p class="text-slate-400 text-xs">Scriptwriter (Teman Daksa)</p>
+                                </div>
+                                <div class="text-xs font-mono text-brand-400"><i class="fas fa-file-alt mr-1"></i>Portfolio</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 relative bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-sm font-bold text-brand-500 tracking-wider uppercase mb-3">Rekam Jejak Hanenda</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-12">Kredibilitas Institusi Kami</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Achievement 1 -->
+                <div class="glass-panel p-6 rounded-2xl text-left fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=600&h=400" class="w-full h-40 object-cover rounded-xl mb-4 grayscale hover:grayscale-0 transition duration-500">
+                    <span class="text-xs font-bold bg-blue-500/20 text-blue-400 px-2 py-1 rounded-full mb-3 inline-block">Kolaborasi Nasional</span>
+                    <h4 class="text-lg font-bold text-white mb-2">Hanenda Disability Fest</h4>
+                    <p class="text-sm text-slate-400">Kolaborasi strategis dengan Kanwil DJPb DIY merayakan Hari Disabilitas Internasional, menegaskan posisi kami sebagai mitra pemerintah yang solid.</p>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="glass-panel p-6 rounded-2xl text-left fade-in-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&q=80&w=600&h=400" class="w-full h-40 object-cover rounded-xl mb-4 grayscale hover:grayscale-0 transition duration-500">
+                    <span class="text-xs font-bold bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full mb-3 inline-block">Rumah Vokasi</span>
+                    <h4 class="text-lg font-bold text-white mb-2">Inkubator Mandiri</h4>
+                    <p class="text-sm text-slate-400">Telah memiliki rekam jejak dalam mengelola program vokasi pelestarian budaya dan kuliner. Kini, siap berekspansi ke sektor ekonomi kreatif visual.</p>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="glass-panel p-6 rounded-2xl text-left fade-in-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=600&h=400" class="w-full h-40 object-cover rounded-xl mb-4 grayscale hover:grayscale-0 transition duration-500">
+                    <span class="text-xs font-bold bg-brand-500/20 text-brand-400 px-2 py-1 rounded-full mb-3 inline-block">Transparansi</span>
+                    <h4 class="text-lg font-bold text-white mb-2">Manajemen Akuntabel</h4>
+                    <p class="text-sm text-slate-400">Tata kelola yayasan yang jelas, diakui dan pernah diliput berbagai media nasional (ANTARA News) atas upaya nyata pengarusutamaan inklusivitas di DIY.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="budget" class="py-24 relative bg-slate-900 border-t border-white/5">
+         <div class="absolute left-0 bottom-0 w-full h-1/2 bg-gradient-to-t from-dark to-transparent -z-10"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 fade-in-up">
+                <h2 class="text-sm font-bold text-brand-500 tracking-wider uppercase mb-3">Transparansi Anggaran</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-white mb-4">Postur Anggaran Presisi</h3>
+                <p class="text-slate-400 max-w-2xl mx-auto">Kami mendesain RAB dengan rasio ideal: mayoritas untuk belanja modal (aset jangka panjang) dan tidak ada alokasi honorarium untuk pengurus internal yayasan.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl overflow-hidden fade-in-up delay-200 shadow-2xl">
+                <!-- Header -->
+                <div class="bg-white/5 border-b border-white/10 p-6 flex justify-between items-center">
+                    <div class="font-bold text-white">Ringkasan RAB Pengajuan Hibah</div>
+                    <div class="text-xs font-mono text-slate-400">Total: Rp 87.375.000</div>
+                </div>
+                
+                <!-- Items -->
+                <div class="p-6">
+                    <div class="space-y-4">
+                        <!-- Item Row -->
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <h4 class="text-white font-medium">1. Belanja Modal Aset Produktif (Inventaris)</h4>
+                                <p class="text-xs text-slate-400 mt-1">Kamera, Lensa, Laptop Editing, Paket Audio</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-brand-400 text-sm font-bold">~64%</div>
+                                <div class="text-white font-mono">Rp 56.000.000</div>
+                            </div>
+                        </div>
+
+                         <!-- Item Row -->
+                         <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <h4 class="text-white font-medium">2. Pelatihan & Pra-Produksi (Kapasitas)</h4>
+                                <p class="text-xs text-slate-400 mt-1">Honor Mentor Eksternal, Juru Bahasa Isyarat, Sewa Ruang</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-slate-500 text-sm font-bold">~13%</div>
+                                <div class="text-white font-mono">Rp 11.375.000</div>
+                            </div>
+                        </div>
+
+                        <!-- Item Row -->
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <h4 class="text-white font-medium">3. Biaya Produksi Lapangan & Gelar Karya</h4>
+                                <p class="text-xs text-slate-400 mt-1">Operasional Syuting, Sewa Gedung Pemkab, Publikasi</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-slate-500 text-sm font-bold">~23%</div>
+                                <div class="text-white font-mono">Rp 20.000.000</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-brand-500/10 border border-brand-500/20 rounded-xl p-4 flex justify-between items-center">
+                        <div class="font-bold text-white text-lg">TOTAL KEBUTUHAN</div>
+                        <div class="text-2xl font-bold text-brand-400 font-mono">Rp 87.375.000</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-dark py-12 border-t border-white/10 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="w-16 h-16 rounded-full bg-brand-500 mx-auto flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-brand-500/30 mb-6">H</div>
+            <h4 class="text-2xl font-serif text-white mb-2">Yayasan Hanenda</h4>
+            <p class="text-slate-400 mb-8 italic">"Aku Kamu Kita Setara"</p>
+            
+            <div class="flex flex-col items-center gap-4 mb-8">
+                <a href="https://wa.me/628112653572" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-green-600 hover:bg-green-500 text-white font-medium transition-all shadow-lg shadow-green-600/30">
+                    <i class="fab fa-whatsapp text-xl"></i> Hubungi Kami: 0811-2653-572
+                </a>
+                
+                <div class="flex justify-center gap-6 text-slate-500 mt-4">
+                    <a href="#" class="hover:text-brand-500 transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+                    <a href="#" class="hover:text-brand-500 transition-colors"><i class="fab fa-youtube text-xl"></i></a>
+                    <a href="#" class="hover:text-brand-500 transition-colors"><i class="fas fa-envelope text-xl"></i></a>
+                </div>
+            </div>
+            
+            <p class="text-sm text-slate-600">Dokumen Persiapan Pitching Hibah Pemkab Sleman &copy; 2026. <br>Format Interaktif oleh Hanenda.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll effect for Navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-dark/90', 'backdrop-blur-md', 'shadow-lg', 'border-b', 'border-white/10');
+                nav.classList.remove('bg-transparent');
+            } else {
+                nav.classList.remove('bg-dark/90', 'backdrop-blur-md', 'shadow-lg', 'border-b', 'border-white/10');
+                nav.classList.add('bg-transparent');
+            }
+        });
+
+        // Intersection Observer for Fade-in Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Trigger width animation for chart bars if they exist in the element
+                    const bars = entry.target.querySelectorAll('.chart-bar');
+                    bars.forEach(bar => {
+                        setTimeout(() => {
+                            bar.style.width = bar.getAttribute('data-width');
+                        }, 500); // slight delay for visual effect
+                    });
+                    
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach((elem) => {
+            observer.observe(elem);
+        });
+    </script>
+</body>
+</html>
